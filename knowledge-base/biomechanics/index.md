@@ -38,3 +38,4 @@
 
 - [[../exercises/index]] — практическое применение биомеханики
 - [[../volume-landmarks/fractional-sets]] — вклад синергистов
+- [[../methodology/multi-rep-bench-press]]: Положение лопаток и таза, ширина хвата в многоповторном жиме.

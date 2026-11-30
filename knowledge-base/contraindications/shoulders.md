@@ -217,3 +217,4 @@
 - [[../exercises/exercise-library]] — каноническая библиотека для замен
 
 Источник, [[../research/index]]
+- [[../methodology/multi-rep-bench-press]]: Выбор хвата и управление нагрузкой на плечо у жимовиков.

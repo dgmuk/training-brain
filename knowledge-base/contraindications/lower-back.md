@@ -234,3 +234,4 @@
 - [[../recovery/recovery-markers]] — мониторинг
 
 Источник, [[../research/index]]
+- [[../methodology/multi-rep-bench-press]]: Грудной мост и контроль положения поясницы в жиме.

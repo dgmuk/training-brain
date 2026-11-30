@@ -32,3 +32,4 @@
 - [[../volume-landmarks/index]] — объём внутри периодов
 - [[../recovery/index]] — восстановление между фазами
 - [[../research/volume-landmarks-2024]] — источники
+- [[../methodology/multi-rep-bench-press]]: Специфическая периодизация для многоповторного жима.

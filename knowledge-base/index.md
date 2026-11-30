@@ -41,6 +41,7 @@
 - [[methodology/specialization-phase]] — блок специализации на отстающую группу
 - [[methodology/peaking-protocols]] — подведение к пику и тейпер
 - [[methodology/bench-specialization]] — специализация на жиме лёжа
+- [[methodology/multi-rep-bench-press]]: подготовка к Народному и Русскому жиму, техника и нормативы
 - [[methodology/aging-trainees]] — программирование для клиентов 40+
 - [[methodology/cardio-prescription]] — кардио, зоны и дозировка
 - [[methodology/concurrent-training]] — параллельная тренировка силы и выносливости
