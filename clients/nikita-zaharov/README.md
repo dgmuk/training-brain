@@ -11,4 +11,4 @@
 | 3. Базовая сила | 9-12 | В макроплане |
 | 4. Реализация 10 повторений | 13-16 | В макроплане |
 
-Текущая программа: [[mesocycle-2/week-6]]. Соревновательная методология: [[../../knowledge-base/methodology/multi-rep-bench-press]].
+Текущая программа: [[mesocycle-2/week-7]]. Соревновательная методология: [[../../knowledge-base/methodology/multi-rep-bench-press]].
